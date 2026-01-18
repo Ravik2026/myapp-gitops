@@ -1,7 +1,7 @@
 replicaCount: 2
 
 image:
-  repository: nginx
+  repository: 435335255641.dkr.ecr.ap-south-1.amazonaws.com/myapp
   tag: "latest"
   pullPolicy: IfNotPresent
 
